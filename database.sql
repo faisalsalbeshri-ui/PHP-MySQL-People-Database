@@ -1,0 +1,7 @@
+CREATE TABLE people (
+    id INT NOT NULL AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    status TINYINT(1) NOT NULL DEFAULT 0,
+    PRIMARY KEY (id)
+);
